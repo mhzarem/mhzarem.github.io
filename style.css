@@ -186,6 +186,43 @@ a:hover {
   text-underline-offset: 2px;
 }
 
+/* ========== NEWS ========== */
+.news-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.news-list li {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.55rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.news-date {
+  width: 72px;
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--accent);
+  padding-top: 0.12rem;
+}
+
+.news-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.news-list a {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  margin-left: 0.3rem;
+}
+
 /* ========== RESEARCH BULLETS ========== */
 .research-bullets {
   list-style: none;
@@ -527,6 +564,9 @@ footer a:hover {
 
   .timeline::before { left: 40px; }
   .timeline-date { width: 40px; font-size: 0.75rem; }
+
+  .news-list li { flex-direction: column; gap: 0.1rem; margin-bottom: 0.8rem; }
+  .news-date { width: auto; }
 }
 
 /* ========== PRINT ========== */
