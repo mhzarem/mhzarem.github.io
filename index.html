@@ -7,7 +7,6 @@
   <meta name="description" content="PhD candidate at Iowa State. Multimodal foundation models, LLMs, computer vision, and agentic AI for scientific discovery." />
   <meta name="author" content="Hossein Zaremehrjerdi" />
 
-  <!-- Open Graph -->
   <meta property="og:title" content="Hossein Zaremehrjerdi" />
   <meta property="og:description" content="PhD candidate at Iowa State. Multimodal foundation models, LLMs, computer vision, and agentic AI for scientific discovery." />
   <meta property="og:type" content="website" />
@@ -19,307 +18,354 @@
   <link rel="icon" type="image/jpeg" href="assets/profile.jpg" />
   <link rel="apple-touch-icon" href="assets/profile.jpg" />
 
-  <!-- Fonts: Söhne-inspired + IBM Plex Mono for technical details -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main>
 
-    <!-- ============ HERO ============ -->
-    <header class="hero">
-      <img src="assets/profile.jpg" alt="Hossein Zaremehrjerdi" class="hero-photo" onerror="this.style.display='none'" />
-      <div class="hero-text">
-        <h1>Hossein Zaremehrjerdi</h1>
-        <p class="role">PhD candidate · Iowa State University</p>
-        <nav class="links">
-          <a href="mailto:mhzarem@gmail.com">email</a>
-          <a href="https://scholar.google.com/citations?user=CBcYkkAAAAAJ&hl=en" target="_blank" rel="noopener">scholar</a>
-          <a href="https://github.com/mhzarem" target="_blank" rel="noopener">github</a>
-          <a href="https://www.linkedin.com/in/hosseinzarem/" target="_blank" rel="noopener">linkedin</a>
-          <a href="assets/CV.pdf" target="_blank" rel="noopener">cv</a>
-        </nav>
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/profile.jpg" alt="" class="brand-photo" />
+        <span>Hossein Zaremehrjerdi</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#news">News</a>
+        <a href="#journey">Journey</a>
+        <a href="#work">Work</a>
+        <a href="#publications">Publications</a>
+      </nav>
+      <a href="assets/CV.pdf" target="_blank" rel="noopener" class="btn btn-dark btn-sm">CV</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO (about me) ============ -->
+    <section class="hero">
+      <svg class="hero-clouds" aria-hidden="true" preserveAspectRatio="none">
+        <filter id="clouds" x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.0035 0.008" numOctaves="5" seed="7" />
+          <feColorMatrix values="0 0 0 0 0.54
+                                 0 0 0 0 0.64
+                                 0 0 0 0 0.80
+                                 2.8 0 0 0 -1.02" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#clouds)" />
+      </svg>
+
+      <div class="wrap hero-inner">
+        <img src="assets/profile.jpg" alt="Hossein Zaremehrjerdi" class="portrait" />
+        <div class="hero-copy">
+          <p class="eyebrow">PhD candidate · Electrical and Computer Engineering · Iowa State University</p>
+          <h1>Hossein Zaremehrjerdi</h1>
+          <p class="lede">
+            I build foundation models, LLM agents, and computer vision systems for scientific discovery.
+            I'm a graduate research assistant at AIIRA, working on molecular foundation models and vision-language systems used in the real world.
+            Before that I studied computer engineering at Amirkabir University in Tehran, and I've interned at Bayer and Corteva.
+          </p>
+          <div class="cta">
+            <a href="mailto:mhzarem@gmail.com" class="btn btn-dark">Email me</a>
+            <a href="assets/CV.pdf" target="_blank" rel="noopener" class="btn btn-light">CV</a>
+            <span class="hero-links">
+              <a href="https://scholar.google.com/citations?user=CBcYkkAAAAAJ&hl=en" target="_blank" rel="noopener">scholar</a>
+              <a href="https://github.com/mhzarem" target="_blank" rel="noopener">github</a>
+              <a href="https://www.linkedin.com/in/hosseinzarem/" target="_blank" rel="noopener">linkedin</a>
+            </span>
+          </div>
+          <div class="hero-logos">
+            <span class="label">Experience</span>
+            <a href="https://www.iastate.edu/" target="_blank" rel="noopener" title="Iowa State University"><img src="assets/logos/isu.png" alt="Iowa State University" class="isu" /></a>
+            <a href="https://www.bayer.com/en/" target="_blank" rel="noopener" title="Bayer"><img src="assets/logos/bayer.png" alt="Bayer" /></a>
+            <a href="https://www.corteva.com/" target="_blank" rel="noopener" title="Corteva Agriscience"><img src="assets/logos/corteva.png" alt="Corteva Agriscience" /></a>
+            <a href="https://aut.ac.ir/" target="_blank" rel="noopener" title="Amirkabir University of Technology"><img src="assets/logos/amirkabir.png" alt="Amirkabir University of Technology" /></a>
+          </div>
+        </div>
       </div>
-    </header>
+    </section>
 
-    <!-- ============ ABOUT (tight) ============ -->
-    <section class="about">
-      <p>
-        I build <strong>foundation models</strong>, <strong>LLM agents</strong>, and <strong>computer vision systems</strong> for scientific discovery —
-        from molecular representation learning at the multi-billion scale to vision-language models in production.
-      </p>
+    <!-- ============ FOCUS ============ -->
+    <section class="wrap section" id="focus">
+      <div class="section-head">
+        <h2>Focus</h2>
+      </div>
+      <div class="focus">
+        <div><h3>Multimodal foundation models</h3><p>Drug discovery and π-conjugated molecule generation at the 6B scale.</p></div>
+        <div><h3>Agentic AI and LLMs</h3><p>LangGraph, MCP, multi-agent orchestration, RAG.</p></div>
+        <div><h3>Computer vision</h3><p>VLMs, SAM, DINO, zero-shot phenotyping.</p></div>
+        <div><h3>Domains</h3><p>Drug discovery, materials, biomedical imaging, agriculture.</p></div>
+      </div>
     </section>
 
     <!-- ============ NEWS ============ -->
-    <section>
-      <h2>news</h2>
-      <ul class="news-list">
-        <li><span class="news-date">Dec 2026</span><span>Presented the π-Atlas poster at the <strong>MRS Fall Meeting</strong> in Boston.</span></li>
-        <li><span class="news-date">2026</span><span>"Does Geometry Matter?" accepted at the <strong>AI4Mat-NeurIPS 2026</strong> workshop. <a href="https://baskargroup.github.io/pi-atlas/" target="_blank" rel="noopener">project page</a></span></li>
-        <li><span class="news-date">Sep 2026</span><span>MaizeEar-SAM published in <strong>The Plant Phenome Journal</strong>. <a href="https://doi.org/10.1002/ppj2.70102" target="_blank" rel="noopener">paper</a></span></li>
-        <li><span class="news-date">2026</span><span>Des Moines property-condition workflow deployed on <strong>66,701 properties</strong>; code and demo released. <a href="https://baskargroup.github.io/des-moines-property-assessment/" target="_blank" rel="noopener">project page</a></span></li>
+    <section class="wrap section" id="news">
+      <div class="section-head">
+        <h2>Latest</h2>
+      </div>
+      <ul class="news">
+        <li><span class="date">Dec 2026</span><p>Presented the π-Atlas poster at the <strong>MRS Fall Meeting</strong> in Boston.</p></li>
+        <li><span class="date">2026</span><p>"Does Geometry Matter?" accepted at the <strong>AI4Mat-NeurIPS 2026</strong> workshop. <a href="https://baskargroup.github.io/pi-atlas/" target="_blank" rel="noopener" class="link-arrow sm">Project page <span>→</span></a></p></li>
+        <li><span class="date">Sep 2026</span><p>MaizeEar-SAM published in <strong>The Plant Phenome Journal</strong>. <a href="https://doi.org/10.1002/ppj2.70102" target="_blank" rel="noopener" class="link-arrow sm">Paper <span>→</span></a></p></li>
+        <li><span class="date">2026</span><p>Des Moines property-condition workflow deployed on <strong>66,701 properties</strong>; code and demo released. <a href="https://baskargroup.github.io/des-moines-property-assessment/" target="_blank" rel="noopener" class="link-arrow sm">Project page <span>→</span></a></p></li>
       </ul>
     </section>
 
-    <!-- ============ RESEARCH (bullets, not paragraphs) ============ -->
-    <section>
-      <h2>research</h2>
-      <ul class="research-bullets">
-        <li><strong>Multimodal foundation models</strong> — drug discovery &amp; π-conjugated molecule generation at the 6B scale</li>
-        <li><strong>Agentic AI &amp; LLMs</strong> — LangGraph, MCP, multi-agent orchestration, RAG</li>
-        <li><strong>Computer vision</strong> — VLMs, SAM, DINO, zero-shot phenotyping</li>
-        <li><strong>Domains</strong> — drug discovery, materials, biomedical imaging, agriculture</li>
-      </ul>
-    </section>
-
-    <!-- ============ TIMELINE ============ -->
-    <section>
-      <h2>journey</h2>
-      <ol class="timeline">
-
-        <li class="timeline-item">
-          <div class="timeline-date">2026</div>
-          <div class="timeline-content">
-            <img src="assets/logos/isu.png" class="timeline-logo" alt="" onerror="this.style.display='none'" />
-            <div class="timeline-text">
-              <p class="t-title">Iowa State University — PhD candidate</p>
-              <p class="t-sub">Graduate Research Assistant · AIIRA</p>
-            </div>
-          </div>
-        </li>
-
-        <li class="timeline-item">
-          <div class="timeline-date">2025</div>
-          <div class="timeline-content">
-            <img src="assets/logos/bayer.png" class="timeline-logo" alt="" onerror="this.style.display='none'" />
-            <div class="timeline-text">
-              <p class="t-title">Bayer — Data Science &amp; Visualization Intern</p>
-              <p class="t-sub">Foundation models for Cell Painting · Chesterfield, MO</p>
-            </div>
-          </div>
-        </li>
-
-        <li class="timeline-item">
-          <div class="timeline-date">2024</div>
-          <div class="timeline-content">
-            <img src="assets/logos/corteva.png" class="timeline-logo" alt="" onerror="this.style.display='none'" />
-            <div class="timeline-text">
-              <p class="t-title">Corteva Agriscience — Data Scientist Intern</p>
-              <p class="t-sub">Production LLM systems to 1,000+ users · Des Moines, IA</p>
-            </div>
-          </div>
-        </li>
-
-        <li class="timeline-item">
-          <div class="timeline-date">2023</div>
-          <div class="timeline-content">
-            <img src="assets/logos/isu.png" class="timeline-logo" alt="" onerror="this.style.display='none'" />
-            <div class="timeline-text">
-              <p class="t-title">Iowa State University — M.S. + PhD start</p>
-              <p class="t-sub">Joined AIIRA</p>
-            </div>
-          </div>
-        </li>
-
-        <li class="timeline-item">
-          <div class="timeline-date">2020</div>
-          <div class="timeline-content">
-            <img src="assets/logos/amirkabir.png" class="timeline-logo" alt="" onerror="this.style.display='none'" />
-            <div class="timeline-text">
-              <p class="t-title">Amirkabir University of Technology — B.S. Computer Engineering</p>
-              <p class="t-sub">Tehran, Iran · Thesis: CNN implementation with CUDA</p>
-            </div>
-          </div>
-        </li>
-
+    <!-- ============ JOURNEY ============ -->
+    <section class="wrap section" id="journey">
+      <div class="section-head">
+        <h2>Journey</h2>
+      </div>
+      <ol class="journey">
+        <li><span class="j-year">2026</span><img src="assets/logos/isu.png" alt="" /><div><h3>Iowa State University · PhD candidate</h3><p>Graduate Research Assistant · AIIRA</p></div></li>
+        <li><span class="j-year">2025</span><img src="assets/logos/bayer.png" alt="" /><div><h3>Bayer · Data Science &amp; Visualization Intern</h3><p>Foundation models for Cell Painting · Chesterfield, MO</p></div></li>
+        <li><span class="j-year">2024</span><img src="assets/logos/corteva.png" alt="" /><div><h3>Corteva Agriscience · Data Scientist Intern</h3><p>Production LLM systems to 1,000+ users · Des Moines, IA</p></div></li>
+        <li><span class="j-year">2023</span><img src="assets/logos/isu.png" alt="" /><div><h3>Iowa State University · M.S. + PhD start</h3><p>Joined AIIRA</p></div></li>
+        <li><span class="j-year">2020</span><img src="assets/logos/amirkabir.png" alt="" /><div><h3>Amirkabir University of Technology · B.S. Computer Engineering</h3><p>Tehran, Iran · Thesis: CNN implementation with CUDA</p></div></li>
       </ol>
     </section>
 
-    <!-- ============ PROJECTS (Karpathy-style cards with thumbnails) ============ -->
-    <section>
-      <h2>projects</h2>
+    <!-- ============ FEATURED WORK ============ -->
+    <section id="work">
 
-      <div class="project-card">
-        <a href="https://baskargroup.github.io/pi-atlas/" target="_blank" rel="noopener" class="thumb">
-          <img src="assets/projects/molfm.jpg" alt="Multimodal molecular foundation model" onerror="this.parentElement.classList.add('no-img')" />
-        </a>
-        <div class="project-body">
-          <h3>π-Atlas — Multimodal Molecular Foundation Model</h3>
-          <p class="project-meta">2024 – present · with University of Kentucky · AI4Mat-NeurIPS 2026 · poster at MRS Fall Meeting 2026, Boston</p>
-          <p>
-            A multimodal foundation model fusing <strong>1D SMILES, 2D molecular graphs, and 3D conformers</strong>, pretrained on
-            <strong>~6 billion molecules</strong> (scaling to 10B) for downstream property prediction.
-            Includes an HPC pipeline for large-scale 3D geometry generation.
-            On a 30M π-conjugated subset, 3D pretraining cuts HOMO/LUMO/gap error by up to <strong>22%</strong> and beats every 1D and 2D configuration.
-          </p>
-          <p class="project-links">
-            <a href="https://baskargroup.github.io/pi-atlas/" target="_blank" rel="noopener">project page</a>
-          </p>
+      <!-- π-Atlas -->
+      <article class="wrap feature">
+        <div class="feature-copy">
+          <p class="label">Molecular foundation models · with University of Kentucky</p>
+          <h2>Does geometry matter?<br />3D pretraining wins.</h2>
+          <p class="feature-lead">π-Atlas is a multimodal molecular foundation model fusing 1D SMILES, 2D graphs, and 3D conformers, pretrained on ~6 billion molecules.</p>
+          <p class="feature-body">On a 30M-molecule π-conjugated dataset with GFN2-xTB geometries, 3D coordinate-denoising pretraining cuts HOMO, LUMO, and gap error by up to 22% and beats every fingerprint and graph configuration.</p>
+          <dl class="stats">
+            <div><dt>~6B</dt><dd>molecules in pretraining</dd></div>
+            <div><dt>30M</dt><dd>π-conjugated molecules</dd></div>
+            <div><dt>−22%</dt><dd>error from 3D pretraining</dd></div>
+          </dl>
+          <p class="feature-meta">AI4Mat-NeurIPS 2026 · poster at MRS Fall Meeting 2026, Boston</p>
+          <div class="cta">
+            <a href="https://baskargroup.github.io/pi-atlas/" target="_blank" rel="noopener" class="btn btn-light">Project page</a>
+          </div>
         </div>
+        <figure class="window feature-media">
+          <div class="window-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="window-title">OCELOT gap prediction</span>
+            <span class="badge badge-green">AI4Mat · NeurIPS 2026</span>
+          </div>
+          <div class="window-body">
+            <p class="chart-label">Test MAE (eV), lower is better · 30M pretraining, full fine-tuning</p>
+            <div class="bars">
+              <div class="bar-row"><span class="bar-name">Fingerprint MLP <em>1D</em></span><span class="bar"><b style="width: 92.8%"></b></span><span class="bar-val">0.557</span></div>
+              <div class="bar-row"><span class="bar-name">GraphGPS <em>2D</em></span><span class="bar"><b style="width: 84.0%"></b></span><span class="bar-val">0.504</span></div>
+              <div class="bar-row"><span class="bar-name">SchNet <em>3D</em></span><span class="bar"><b style="width: 85.9%"></b></span><span class="bar-val">0.515</span></div>
+              <div class="bar-row best"><span class="bar-name">EquiformerV2-XL <em>3D</em></span><span class="bar"><b style="width: 78.2%"></b></span><span class="bar-val">0.469</span></div>
+            </div>
+            <div class="window-foot">
+              <span>2,515-molecule scaffold-disjoint test split</span>
+              <span class="pill-best">best: 3D</span>
+            </div>
+          </div>
+        </figure>
+      </article>
+
+      <!-- Des Moines -->
+      <article class="wrap feature reverse">
+        <div class="feature-copy">
+          <p class="label">Vision-language models · with the City of Des Moines</p>
+          <h2>Three VLMs.<br />One auditable verdict.</h2>
+          <p class="feature-lead">Three vision-language models independently apply the City's rubric to street-level photos. Each returns a score, visible evidence, and a rationale staff can audit.</p>
+          <p class="feature-body">Unanimous decisions are used for monitoring and disagreements go to staff review. Block-group scores correlate with the City's 2022 survey (r = 0.73). Presented to the City Manager.</p>
+          <dl class="stats">
+            <div><dt>96.3%</dt><dd>accuracy on unanimous calls</dd></div>
+            <div><dt>66,701</dt><dd>properties assessed</dd></div>
+            <div><dt>r = 0.73</dt><dd>vs. City survey</dd></div>
+          </dl>
+          <div class="cta">
+            <a href="https://baskargroup.github.io/des-moines-property-assessment/" target="_blank" rel="noopener" class="btn btn-light">Project page</a>
+            <a href="https://huggingface.co/spaces/BGLab/des-moines-property-demo" target="_blank" rel="noopener" class="link-arrow">Live demo <span>→</span></a>
+            <a href="https://github.com/baskargroup/des-moines-property-assessment" target="_blank" rel="noopener" class="link-arrow">Code <span>→</span></a>
+          </div>
+        </div>
+        <figure class="window feature-media">
+          <div class="window-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="window-title">Property review · consensus</span>
+            <span class="badge badge-green">Agreed</span>
+          </div>
+          <div class="window-body consensus">
+            <div class="vote"><span class="vote-model">Model A</span><span class="vote-score">Healthy</span><span class="vote-ev">Roof and siding intact; yard maintained</span><span class="check">✓</span></div>
+            <div class="vote"><span class="vote-model">Model B</span><span class="vote-score">Healthy</span><span class="vote-ev">No visible structural damage</span><span class="check">✓</span></div>
+            <div class="vote"><span class="vote-model">Model C</span><span class="vote-score">Healthy</span><span class="vote-ev">Exterior in good repair</span><span class="check">✓</span></div>
+            <div class="route">
+              <span class="route-item ok">Unanimous → used for monitoring</span>
+              <span class="route-item">Disagreement → staff review queue</span>
+            </div>
+            <p class="caption">Illustrative example of the workflow</p>
+          </div>
+        </figure>
+      </article>
+
+      <!-- AgReason -->
+      <article class="wrap feature">
+        <div class="feature-copy">
+          <p class="label">LLM reasoning · agriculture</p>
+          <h2>Reasoning models<br />for agriculture.</h2>
+          <p class="feature-lead">AgReason is the first expert-curated benchmark for large reasoning models in agriculture, with a 44.6K-pair training set for LoRA fine-tuning of open-source models.</p>
+          <dl class="stats">
+            <div><dt>100</dt><dd>expert-curated questions</dd></div>
+            <div><dt>44.6K</dt><dd>training pairs</dd></div>
+          </dl>
+          <div class="cta">
+            <a href="https://baskargroup.github.io/Ag_reasoning/" target="_blank" rel="noopener" class="btn btn-light">Project page</a>
+            <a href="https://arxiv.org/abs/2505.19259" target="_blank" rel="noopener" class="link-arrow">arXiv <span>→</span></a>
+          </div>
+        </div>
+        <figure class="window feature-media">
+          <div class="window-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="window-title">AgReason framework</span>
+          </div>
+          <img src="assets/featured/agreason-framework.svg" alt="AgReason framework diagram" class="contain" />
+        </figure>
+      </article>
+    </section>
+
+    <!-- ============ MORE WORK ============ -->
+    <section class="wrap section">
+      <div class="section-head">
+        <h2>More work</h2>
       </div>
-
-      <div class="project-card">
-        <div class="thumb">
-          <img src="assets/projects/bioshield.jpg" alt="Bio-Shield agentic biosecurity system" onerror="this.parentElement.classList.add('no-img')" />
-        </div>
-        <div class="project-body">
-          <h3>Bio-Shield — Agentic Biosecurity</h3>
-          <p class="project-meta">2025 – present</p>
-          <p>
-            Multi-agent LLM system for real-time identification and risk assessment of invasive insects.
-            Built with <strong>LangGraph + LangChain</strong>, connecting specialized sub-agents via tool-calling and <strong>MCP servers</strong>.
+      <div class="cards">
+        <article class="card">
+          <p class="card-meta">2023 – 2026 · The Plant Phenome Journal</p>
+          <h3>MaizeEar-SAM</h3>
+          <p>Zero-shot maize ear phenotyping with the Segment Anything Model, removing manual annotation at scale. Graph-based kernel counting.</p>
+          <p class="card-links">
+            <a href="https://doi.org/10.1002/ppj2.70102" target="_blank" rel="noopener" class="link-arrow sm">Paper <span>→</span></a>
+            <a href="https://github.com/mhzarem/MaizeEar-SAM" target="_blank" rel="noopener" class="link-arrow sm">Code <span>→</span></a>
           </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <a href="https://arxiv.org/abs/2505.19259" target="_blank" rel="noopener" class="thumb">
-          <img src="assets/projects/agreason.jpg" alt="AgReason — LLM reasoning for agriculture" onerror="this.parentElement.classList.add('no-img')" />
-        </a>
-        <div class="project-body">
-          <h3>AgReason — LLM Reasoning for Agriculture</h3>
-          <p class="project-meta">2025</p>
-          <p>
-            First expert-curated benchmark (100 questions) and 44.6K-pair training dataset for large reasoning models in agriculture.
-            LoRA fine-tuning of open-source LRMs.
-          </p>
-          <p class="project-links">
-            <a href="https://arxiv.org/abs/2505.19259" target="_blank" rel="noopener">arXiv</a>
-            <a href="https://baskargroup.github.io/Ag_reasoning/" target="_blank" rel="noopener">project page</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="thumb">
-          <img src="assets/projects/cellpainting.jpg" alt="Cell Painting foundation models at Bayer" onerror="this.parentElement.classList.add('no-img')" />
-        </div>
-        <div class="project-body">
-          <h3>Cell Painting Foundation Models @ Bayer</h3>
-          <p class="project-meta">Summer 2025 · Chesterfield, MO</p>
-          <p>
-            Foundation-model image pipelines for Cell Painting using <strong>DINO + OpenFold</strong>, accelerating
-            pesticide discovery. Cut workflow time from one week to <strong>30 minutes</strong> via automated AWS provisioning.
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <a href="https://baskargroup.github.io/des-moines-property-assessment/" target="_blank" rel="noopener" class="thumb">
-          <img src="assets/projects/desmoines.jpg" alt="Automated property assessment for City of Des Moines" onerror="this.parentElement.classList.add('no-img')" />
-        </a>
-        <div class="project-body">
-          <h3>Auditable VLM Consensus for Citywide Property Monitoring — City of Des Moines</h3>
-          <p class="project-meta">2025 – 2026 · in collaboration with the City of Des Moines</p>
-          <p>
-            Three vision-language models independently apply the City's rubric to street-level images, each returning a score, visible evidence, and a rationale.
-            Unanimous decisions reach <strong>96.3% accuracy</strong>; disagreements go to staff review.
-            Deployed on <strong>66,701 residential properties</strong> citywide, with block-group scores correlating with the City's 2022 survey (r = 0.73). Presented to the City Manager.
-          </p>
-          <p class="project-links">
-            <a href="https://baskargroup.github.io/des-moines-property-assessment/" target="_blank" rel="noopener">project page</a>
-            <a href="https://github.com/baskargroup/des-moines-property-assessment" target="_blank" rel="noopener">code</a>
-            <a href="https://huggingface.co/spaces/BGLab/des-moines-property-demo" target="_blank" rel="noopener">demo</a>
-            <a href="https://www.linkedin.com/posts/traciastate_great-discussion-presenting-our-work-on-activity-7442255442468274176-1-R7" target="_blank" rel="noopener">presentation</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <a href="https://arxiv.org/abs/2502.13399" target="_blank" rel="noopener" class="thumb">
-          <img src="assets/projects/maizeear.jpg" alt="MaizeEar-SAM zero-shot phenotyping" onerror="this.parentElement.classList.add('no-img')" />
-        </a>
-        <div class="project-body">
-          <h3>MaizeEar-SAM — Zero-Shot Phenotyping</h3>
-          <p class="project-meta">2023 – 2026 · The Plant Phenome Journal</p>
-          <p>
-            Zero-shot maize ear phenotyping using <strong>Segment Anything Model (SAM)</strong>, eliminating manual annotation at scale.
-            Graph-based algorithms for kernel counting.
-          </p>
-          <p class="project-links">
-            <a href="https://doi.org/10.1002/ppj2.70102" target="_blank" rel="noopener">paper</a>
-            <a href="https://arxiv.org/abs/2502.13399" target="_blank" rel="noopener">arXiv</a>
-            <a href="https://github.com/mhzarem/MaizeEar-SAM" target="_blank" rel="noopener">code</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="thumb">
-          <img src="assets/projects/corteva.jpg" alt="Corteva Text-to-SQL and enterprise chat" onerror="this.parentElement.classList.add('no-img')" />
-        </div>
-        <div class="project-body">
-          <h3>Text-to-SQL &amp; Enterprise Chat @ Corteva</h3>
-          <p class="project-meta">Summer 2024 · Des Moines, IA</p>
-          <p>
-            Production Text-to-SQL system on Azure (~70% accuracy) with advanced prompt engineering and RAG.
-            Deployed an LLM-based enterprise chat solution to <strong>1,000+ users</strong> via CI/CD.
-          </p>
-        </div>
+        </article>
+        <article class="card">
+          <p class="card-meta">2025 – present</p>
+          <h3>Bio-Shield</h3>
+          <p>Multi-agent LLM system for real-time identification and risk assessment of invasive insects, built with LangGraph, LangChain, and MCP servers.</p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Summer 2025 · Bayer</p>
+          <h3>Cell Painting foundation models</h3>
+          <p>DINO + OpenFold image pipelines for pesticide discovery. Cut workflow time from one week to 30 minutes with automated AWS provisioning.</p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Summer 2024 · Corteva</p>
+          <h3>Text-to-SQL and enterprise chat</h3>
+          <p>Production Text-to-SQL on Azure (~70% accuracy) with prompt engineering and RAG. LLM chat deployed to 1,000+ users via CI/CD.</p>
+        </article>
       </div>
     </section>
 
-    <!-- ============ PUBLICATIONS (compact) ============ -->
-    <section>
-      <h2>publications</h2>
-      <p class="pub-note">full list on <a href="https://scholar.google.com/citations?user=CBcYkkAAAAAJ&hl=en" target="_blank" rel="noopener">google scholar</a></p>
-
-      <ul class="pub-list">
+    <!-- ============ PUBLICATIONS ============ -->
+    <section class="wrap section" id="publications">
+      <div class="section-head">
+        <h2>Publications</h2>
+        <a href="https://scholar.google.com/citations?user=CBcYkkAAAAAJ&hl=en" target="_blank" rel="noopener" class="link-arrow">Full list on Google Scholar <span>→</span></a>
+      </div>
+      <ul class="pubs">
         <li>
-          <strong>Does Geometry Matter? Comparing Fingerprint, Graph, and 3D Pretraining for Molecular Property Prediction.</strong>
-          <span class="authors"><u>H. Zaremehrjerdi</u>, Z. T. Gardner, R. Duke, M. Saadati, S. Muknahallipatna, C. Risko, B. Ganapathysubramanian.</span>
-          <span class="venue">AI4Mat-NeurIPS 2026 Workshop, Sydney · poster at MRS Fall Meeting 2026, Boston.</span>
-          <a href="https://baskargroup.github.io/pi-atlas/" target="_blank" rel="noopener">[project]</a>
+          <span class="pub-year">2026</span>
+          <div>
+            <h3>Does Geometry Matter? Comparing Fingerprint, Graph, and 3D Pretraining for Molecular Property Prediction</h3>
+            <p class="authors"><u>H. Zaremehrjerdi</u>, Z. T. Gardner, R. Duke, M. Saadati, S. Muknahallipatna, C. Risko, B. Ganapathysubramanian</p>
+            <p class="venue">AI4Mat-NeurIPS 2026 · MRS Fall 2026 poster</p>
+            <p class="pub-links"><a href="https://baskargroup.github.io/pi-atlas/" target="_blank" rel="noopener">project</a></p>
+          </div>
         </li>
         <li>
-          <strong>Auditable Vision Language Model Consensus for Citywide Property Condition Monitoring.</strong>
-          <span class="authors"><u>H. Zaremehrjerdi</u>, A. Balu, A. Minhas, B. Ganapathysubramanian.</span>
-          <span class="venue">Preprint, 2026 (arXiv coming soon).</span>
-          <a href="https://baskargroup.github.io/des-moines-property-assessment/" target="_blank" rel="noopener">[project]</a>
-          <a href="https://github.com/baskargroup/des-moines-property-assessment" target="_blank" rel="noopener">[code]</a>
-          <a href="https://huggingface.co/spaces/BGLab/des-moines-property-demo" target="_blank" rel="noopener">[demo]</a>
+          <span class="pub-year">2026</span>
+          <div>
+            <h3>Auditable Vision Language Model Consensus for Citywide Property Condition Monitoring</h3>
+            <p class="authors"><u>H. Zaremehrjerdi</u>, A. Balu, A. Minhas, B. Ganapathysubramanian</p>
+            <p class="venue">Preprint (arXiv coming soon)</p>
+            <p class="pub-links">
+              <a href="https://baskargroup.github.io/des-moines-property-assessment/" target="_blank" rel="noopener">project</a>
+              <a href="https://github.com/baskargroup/des-moines-property-assessment" target="_blank" rel="noopener">code</a>
+              <a href="https://huggingface.co/spaces/BGLab/des-moines-property-demo" target="_blank" rel="noopener">demo</a>
+            </p>
+          </div>
         </li>
         <li>
-          <strong>MaizeEar-SAM: Zero-Shot Maize Ear Phenotyping.</strong>
-          <span class="authors"><u>H. Zaremehrjerdi</u>, L. Coffey, T. Z. Jubery, et al.</span>
-          <span class="venue">The Plant Phenome Journal 9(1), e70102, 2026.</span>
-          <a href="https://doi.org/10.1002/ppj2.70102" target="_blank" rel="noopener">[paper]</a>
-          <a href="https://arxiv.org/abs/2502.13399" target="_blank" rel="noopener">[arXiv]</a>
-          <a href="https://github.com/mhzarem/MaizeEar-SAM" target="_blank" rel="noopener">[code]</a>
+          <span class="pub-year">2026</span>
+          <div>
+            <h3>MaizeEar-SAM: Zero-Shot Maize Ear Phenotyping</h3>
+            <p class="authors"><u>H. Zaremehrjerdi</u>, L. Coffey, T. Z. Jubery, et al.</p>
+            <p class="venue">The Plant Phenome Journal 9(1), e70102</p>
+            <p class="pub-links">
+              <a href="https://doi.org/10.1002/ppj2.70102" target="_blank" rel="noopener">paper</a>
+              <a href="https://arxiv.org/abs/2502.13399" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://github.com/mhzarem/MaizeEar-SAM" target="_blank" rel="noopener">code</a>
+            </p>
+          </div>
         </li>
         <li>
-          <strong>Towards Large Reasoning Models for Agriculture.</strong>
-          <span class="authors"><u>H. Zaremehrjerdi</u>, S. Ganguly, A. Rairdin, et al.</span>
-          <span class="venue">arXiv 2505.19259, 2025.</span>
-          <a href="https://arxiv.org/abs/2505.19259" target="_blank" rel="noopener">[pdf]</a>
+          <span class="pub-year">2025</span>
+          <div>
+            <h3>Towards Large Reasoning Models for Agriculture</h3>
+            <p class="authors"><u>H. Zaremehrjerdi</u>, S. Ganguly, A. Rairdin, et al.</p>
+            <p class="venue">arXiv 2505.19259</p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2505.19259" target="_blank" rel="noopener">pdf</a></p>
+          </div>
         </li>
         <li>
-          <strong>TerraIncognita: A Dynamic Benchmark for Species Discovery Using Frontier Models.</strong>
-          <span class="authors">S. Chiranjeevi, <u>H. Zaremehrjerdi</u>, Z. K. Deng, et al.</span>
-          <span class="venue">arXiv 2506.03182, 2025.</span>
-          <a href="https://arxiv.org/abs/2506.03182" target="_blank" rel="noopener">[pdf]</a>
+          <span class="pub-year">2025</span>
+          <div>
+            <h3>TerraIncognita: A Dynamic Benchmark for Species Discovery Using Frontier Models</h3>
+            <p class="authors">S. Chiranjeevi, <u>H. Zaremehrjerdi</u>, Z. K. Deng, et al.</p>
+            <p class="venue">arXiv 2506.03182</p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2506.03182" target="_blank" rel="noopener">pdf</a></p>
+          </div>
         </li>
         <li>
-          <strong>Use of Artificial Intelligence in Soybean Breeding and Production.</strong>
-          <span class="authors">A. K. Singh, S. E. Jones, <u>H. Zaremehrjerdi</u>, et al.</span>
-          <span class="venue">Advances in Agronomy, 2025.</span>
+          <span class="pub-year">2025</span>
+          <div>
+            <h3>Use of Artificial Intelligence in Soybean Breeding and Production</h3>
+            <p class="authors">A. K. Singh, S. E. Jones, <u>H. Zaremehrjerdi</u>, et al.</p>
+            <p class="venue">Advances in Agronomy</p>
+          </div>
         </li>
         <li>
-          <strong>Recommendation System over Multi-layer Complex Networks.</strong>
-          <span class="authors">R. Hamidi Rad, <u>H. Zaremehrjerdi</u>, Y. Mirmohammad, et al.</span>
-          <span class="venue">SAI Intelligent Systems Conf., Springer, 2023.</span>
+          <span class="pub-year">2023</span>
+          <div>
+            <h3>Recommendation System over Multi-layer Complex Networks</h3>
+            <p class="authors">R. Hamidi Rad, <u>H. Zaremehrjerdi</u>, Y. Mirmohammad, et al.</p>
+            <p class="venue">SAI Intelligent Systems Conference, Springer</p>
+          </div>
         </li>
       </ul>
     </section>
 
-    <!-- ============ FOOTER ============ -->
-    <footer>
-      <p>Hossein Zaremehrjerdi · <a href="mailto:mhzarem@gmail.com">mhzarem@gmail.com</a></p>
-    </footer>
+    <!-- ============ CONTACT ============ -->
+    <section class="contact">
+      <div class="wrap">
+        <h2>Let's talk.</h2>
+        <p>Research collaborations, talks, and roles in foundation models and AI agents.</p>
+        <div class="cta">
+          <a href="mailto:mhzarem@gmail.com" class="btn btn-dark">mhzarem@gmail.com</a>
+          <a href="https://www.linkedin.com/in/hosseinzarem/" target="_blank" rel="noopener" class="link-arrow">LinkedIn <span>→</span></a>
+        </div>
+      </div>
+    </section>
 
   </main>
+
+  <footer class="wrap footer">
+    <span>© 2026 Hossein Zaremehrjerdi</span>
+    <span>
+      <a href="https://scholar.google.com/citations?user=CBcYkkAAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a>
+      <a href="https://github.com/mhzarem" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/hosseinzarem/" target="_blank" rel="noopener">LinkedIn</a>
+    </span>
+  </footer>
+
 </body>
 </html>
